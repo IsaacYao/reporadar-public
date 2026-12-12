@@ -1,0 +1,24 @@
+{
+  "min_stars": 1000,
+  "new_days": 30,
+  "new_min_stars": 200,
+  "watch_topics": [],
+  "watch_keywords": [],
+  "watch_min_stars": 1000,
+  "llm": {
+    "base_url": "http://localhost:11434/v1",
+    "model": "qwen2.5:14b",
+    "api_key_env": "",
+    "workers": 1,
+    "timeout": 180
+  },
+  "llm_remote_example": {
+    "base_url": "https://api.openai.com/v1",
+    "model": "<你的模型名>",
+    "api_key_env": "OPENAI_API_KEY",
+    "workers": 8,
+    "timeout": 180,
+    "_说明": "任何 OpenAI 兼容接口都可以：把这一段的内容复制到上面的 llm，key 写进同目录 .env（OPENAI_API_KEY=...）"
+  },
+  "daily_tag_minutes": 120
+}
